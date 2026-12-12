@@ -1,0 +1,6 @@
+X,Y,n,r,R2,p_value,pente,ordonnee
+Temperature,Height,233,0.104,0.011,0.115,0.3951,34.705
+Rainfall,Biomass,232,-0.054,0.003,0.415,-0.0005,3.511
+Leaf_area,Biomass,232,0.857,0.734,3.7e-68,0.1707,-0.035
+Height,Biomass,233,0.912,0.831,2.73e-91,0.1057,-1.133
+Temperature,Biomass,237,0.021,0.0,0.743,0.0095,2.98

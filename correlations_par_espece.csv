@@ -1,0 +1,16 @@
+Species,X,Y,n,r,p_value
+Cedrus atlantica,Temperature,Height,48,-0.92,2.93e-20
+Cedrus atlantica,Temperature,Biomass,48,-0.93,4.01e-21
+Cedrus atlantica,Rainfall,Biomass,48,0.85,1.95e-14
+Juniperus oxycedrus,Temperature,Height,46,-0.69,1.14e-07
+Juniperus oxycedrus,Temperature,Biomass,48,-0.67,1.93e-07
+Juniperus oxycedrus,Rainfall,Biomass,44,0.61,9.66e-06
+Olea europaea,Temperature,Height,45,0.88,1.12e-15
+Olea europaea,Temperature,Biomass,46,0.84,3.99e-13
+Olea europaea,Rainfall,Biomass,45,-0.74,6.32e-09
+Pinus halepensis,Temperature,Height,48,0.87,1.55e-15
+Pinus halepensis,Temperature,Biomass,48,0.81,2.16e-12
+Pinus halepensis,Rainfall,Biomass,48,-0.73,4.99e-09
+Quercus ilex,Temperature,Height,46,0.15,0.33
+Quercus ilex,Temperature,Biomass,47,0.04,0.776
+Quercus ilex,Rainfall,Biomass,47,-0.05,0.719
